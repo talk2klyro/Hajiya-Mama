@@ -1,0 +1,147 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hajiya Aisha Umar Datti — Balancing Family & Service</title>
+  <meta name="description" content="Landing page / portfolio for Mrs. Amina Musa — civil servant and mother of three from Damaturu, Yobe State, Nigeria." />
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --secondary: #6366f1;
+      --bg: #f9fafb;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --radius: 16px;
+      --max-width: 1100px;
+      font-family: 'Poppins', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); }
+    .container { max-width: var(--max-width); margin: auto; padding: 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo { width: 56px; height: 56px; border-radius: var(--radius); background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 18px; }
+    nav { display: flex; gap: 16px; }
+    nav a { text-decoration: none; color: var(--text); font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: var(--primary); }
+    .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; padding: 40px 0; }
+    .hero h1 { font-size: 2.5rem; margin: 0; color: var(--primary); }
+    .hero p { color: var(--muted); margin-top: 10px; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: var(--radius); font-weight: 600; text-decoration: none; transition: all 0.3s ease; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--secondary); }
+    .btn-outline { border: 2px solid var(--primary); color: var(--primary); }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+    .card { background: white; border-radius: var(--radius); padding: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
+    section { margin-top: 40px; }
+    h2 { color: var(--primary); margin-bottom: 16px; }
+    .family-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .family-card { text-align: center; padding: 20px; background: linear-gradient(180deg, #eef2ff, white); border-radius: var(--radius); }
+    .family-card h4 { margin: 10px 0 5px; color: var(--secondary); }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .tile { border-radius: var(--radius); background: #e0e7ff; height: 100px; display: flex; align-items: center; justify-content: center; color: var(--secondary); font-weight: 500; }
+    form label { font-size: 14px; font-weight: 500; display: block; margin-bottom: 6px; }
+    form input, form textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: var(--radius); margin-bottom: 12px; }
+    footer { text-align: center; padding: 20px 0; margin-top: 40px; color: var(--muted); font-size: 14px; }
+    @media (max-width: 768px) { .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Maman Babies</div>
+        <div>
+          <div style="font-weight:700">Hajiya Aisha </div>
+          <div style="color:var(--muted); font-size:13px">Civil Servant · Damaturu, Yobe State</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#family">Family</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </nav>
+    </header><section class="hero">
+  <div>
+    <h1>Balancing Family, Career & Community</h1>
+    <p>I’m a civil servant based in Damaturu, Yobe State, and a proud mother of three — Baby Hadiza, Baby Adam, and Baby Hanifa.</p>
+    <a href="#contact" class="btn btn-primary" style="margin-right:10px;">Get in Touch</a>
+    <a href="#family" class="btn btn-outline">Meet the Kids</a>
+  </div>
+  <div class="card" style="text-align:center;">
+    <div class="logo" style="width:80px;height:80px;margin:auto;">AM</div>
+    <p style="margin-top:10px; color:var(--muted);">Civil Servant • Damaturu</p>
+  </div>
+</section>
+
+<section id="about" class="card">
+  <h2>About Me</h2>
+  <p>I balance my public service work with raising my three children. I enjoy simple family outings, community activities, and supporting my neighbors.</p>
+</section>
+
+<section id="family">
+  <h2>Meet My Children</h2>
+  <div class="family-grid">
+    <div class="family-card">
+      <h4>Baby Hadiza</h4>
+      <p>Age: 5 — Playful & curious.</p>
+    </div>
+    <div class="family-card">
+      <h4>Baby Adam</h4>
+      <p>Age: 3 — Energetic & fun.</p>
+    </div>
+    <div class="family-card">
+      <h4>Baby Hanifa</h4>
+      <p>Age: 1 — Cheerful & loving.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="card">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="tile">Family Outing</div>
+    <div class="tile">Local Market</div>
+    <div class="tile">Workplace</div>
+    <div class="tile">Children Playing</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form onsubmit="sendEmail(event)">
+    <label for="name">Full Name</label>
+    <input id="name" name="name" type="text" required />
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required />
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" required></textarea>
+
+    <button type="submit" class="btn btn-primary">Send Email</button>
+  </form>
+</section>
+
+<footer>
+  © <span id="year"></span> Hajiya Aisha Umar Datti — Built with ❤️ in Damaturu
+</footer>
+
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function sendEmail(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const subject = encodeURIComponent('Message from ' + name);
+      const body = encodeURIComponent(message + '\n\nFrom: ' + name + ' (' + email + ')');
+      window.location.href = `mailto:audatti@gmail.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
